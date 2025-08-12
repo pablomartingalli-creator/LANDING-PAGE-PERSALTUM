@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Persaltum – Universidad Digital del Infoproducto</title>
+  <meta name="description" content="Formación premium para crear, vender y escalar infoproductos con IA y marketing. Tres niveles: Starter, Pro y Mentoría 1:1. Order bumps y upsells integrados." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link href="/assets/styles.css" rel="stylesheet">
+  <meta property="og:title" content="Persaltum – Tu versión más real">
+  <meta property="og:description" content="Lanza tu empresa digital con embudos, automatizaciones y IA.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/logo.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)}
+    gtag('js', new Date()); gtag('config', 'G-XXXXXXX');
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo"><img src="/assets/logo.svg" alt="Persaltum logo"> <span>Persaltum</span></div>
+        <div class="actions">
+          <a class="badge" href="#planes">Planes</a>
+          <a class="badge" href="#beneficios">Beneficios</a>
+          <a class="btn" href="#checkout">Comenzar ahora</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge">Universidad Digital del Infoproducto • IA & Marketing</span>
+          <h1>Tu Versión Más Real: lanzá y escalá tu empresa digital — sin adivinanzas</h1>
+          <p class="sub">Sistema práctico: estrategia, embudos, automatización y ejecución con IA. Lanzá rápido, validá con clientes reales y escalá a lo grande.</p>
+          <div style="display:flex;gap:.8rem;margin-top:14px">
+            <a class="btn" href="#checkout">Quiero empezar ahora</a>
+            <a class="btn outline" href="#video">Ver VSL</a>
+          </div>
+          <ul class="clean" style="margin-top:14px;color:var(--muted)">
+            <li>✔ Acceso inmediato</li>
+            <li>✔ Garantía 7 días</li>
+            <li>✔ Actualizaciones de por vida (plan Pro)</li>
+          </ul>
+          <div class="urgencia card" style="padding:10px 14px">
+            <span class="badge">Oferta de lanzamiento</span>
+            <span class="timer" id="deadline" aria-live="polite">48:00:00</span>
+            <span class="sub">Precio especial por tiempo limitado.</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="video" id="video">
+            <!-- Reemplazá el src del iframe por tu video (YouTube/Vimeo) -->
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/G761oEnOVtw" title="VSL Persaltum" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div style="margin-top:10px;color:var(--muted);font-size:.9rem">VSL: De cero a un negocio digital rentable con Persaltum.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios">
+      <div class="container">
+        <h2>Lo que te llevás con Persaltum</h2>
+        <p class="sub">Metodología de élite + ejecución simple. Nada de ruido, sólo lo que factura.</p>
+        <div class="grid beneficios">
+          <div class="beneficio"><strong>Negocio desde cero</strong><span class="sub">Roadmap paso a paso para crear, validar y vender.</span></div>
+          <div class="beneficio"><strong>IA aplicada</strong><span class="sub">Prompts, flujos y herramientas para producir y vender más rápido.</span></div>
+          <div class="beneficio"><strong>Ventas probadas</strong><span class="sub">Embudo, anuncios y follow-up listos para usar.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes">
+      <div class="container">
+        <h2>Elegí tu plan</h2>
+        <p class="sub">Empezá hoy. Cambiá el plan cuando quieras.</p>
+        <div class="grid planes">
+          <div class="plan">
+            <span class="badge">Starter • Low Ticket</span>
+            <h3>Inicio Persaltum</h3>
+            <div class="price">US$ <span>49</span></div>
+            <ul class="clean">
+              <li>✔ Acceso al contenido grabado inicial</li>
+              <li>✔ Herramientas esenciales y plantillas</li>
+              <li>✔ Soporte por email</li>
+            </ul>
+            <a class="btn gold" href="#checkout" data-select-plan="starter">Acceder</a>
+          </div>
+
+          <div class="plan highlight">
+            <span class="badge">Pro • Universidad</span>
+            <h3>Persaltum Pro</h3>
+            <div class="price">US$ <span>497</span></div>
+            <ul class="clean">
+              <li>✔ Módulo 1 completo + futuras actualizaciones</li>
+              <li>✔ Embudo y automatizaciones listas para implementar</li>
+              <li>✔ Mentoría grupal mensual + comunidad premium</li>
+              <li>✔ Libro 100–300 págs + recursos IA</li>
+            </ul>
+            <a class="btn" href="#checkout" data-select-plan="pro">Unirme ahora</a>
+          </div>
+
+          <div class="plan">
+            <span class="badge">High Ticket • 1:1</span>
+            <h3>Mentoría Personal</h3>
+            <div class="price">US$ <span>1890</span></div>
+            <ul class="clean">
+              <li>✔ Sesiones 1:1 y plan a medida</li>
+              <li>✔ Implementación y auditoría de embudo/Ads</li>
+              <li>✔ Acceso prioritario y soporte dedicado</li>
+            </ul>
+            <a class="btn outline" href="#checkout" data-select-plan="premium">Aplicar</a>
+          </div>
+        </div>
+        <p class="sub" style="margin-top:10px">¿Buscás acompañamiento ejecutivo integral (done-for-you)? Consultoría premium a medida disponible a solicitud.</p>
+      </div>
+    </section>
+
+    <!-- CHECKOUT + ORDER BUMPS -->
+    <section id="checkout">
+      <div class="container card">
+        <h2>Completar compra</h2>
+        <p class="sub">Elegí tu plan y sumá productos adicionales promocionales (order bumps) para potenciar tu resultado. Se agregan en el mismo pago.</p>
+
+        <div class="grid" style="grid-template-columns:1fr 1fr">
+          <!-- Selección de plan -->
+          <div class="card" style="border-color:rgba(255,122,26,.35)">
+            <h3>1) Elegí tu plan</h3>
+            <label style="display:flex;gap:.6rem;align-items:center;margin:.4rem 0">
+              <input type="radio" name="plan" value="starter" data-price="49" checked> Starter — <strong>US$49</strong>
+            </label>
+            <label style="display:flex;gap:.6rem;align-items:center;margin:.4rem 0">
+              <input type="radio" name="plan" value="pro" data-price="497"> Pro — <strong>US$497</strong>
+            </label>
+            <label style="display:flex;gap:.6rem;align-items:center;margin:.4rem 0">
+              <input type="radio" name="plan" value="premium" data-price="1890"> Mentoría 1:1 — <strong>US$1890</strong>
+            </label>
+          </div>
+
+          <!-- Order bumps -->
+          <div class="card" style="border-color:rgba(194,169,75,.35)">
+            <h3>2) Bonos promocionales (opcional)</h3>
+            <p class="sub">Precios de lanzamiento por única vez.</p>
+            <label style="display:flex;justify-content:space-between;align-items:center;margin:.4rem 0">
+              <span>
+                <strong>Libro “El Infoproducto Digital”</strong>
+                <small class="sub" style="display:block">Edición inicial 100–300 págs. <span class="was">US$59</span></small>
+              </span>
+              <span>
+                <input type="checkbox" class="addon" data-name="Libro" data-price="37">
+                <strong>US$37</strong>
+              </span>
+            </label>
+            <label style="display:flex;justify-content:space-between;align-items:center;margin:.4rem 0">
+              <span>
+                <strong>Pack de Plantillas</strong>
+                <small class="sub" style="display:block">Landing, emails, guiones VSL, anuncios. <span class="was">US$29</span></small>
+              </span>
+              <span>
+                <input type="checkbox" class="addon" data-name="Plantillas" data-price="15">
+                <strong>US$15</strong>
+              </span>
+            </label>
+            <label style="display:flex;justify-content:space-between;align-items:center;margin:.4rem 0">
+              <span>
+                <strong>Recursos de IA</strong>
+                <small class="sub" style="display:block">Prompts y flujos listos. <span class="was">US$29</span></small>
+              </span>
+              <span>
+                <input type="checkbox" class="addon" data-name="Recursos IA" data-price="15">
+                <strong>US$15</strong>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Resumen -->
+        <div class="card" style="margin-top:12px;border-color:rgba(255,122,26,.35)">
+          <h3>Resumen</h3>
+          <div id="summary" class="sub">Plan: Pro · Add‑ons: —</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div class="badge">Promoción: si tu carrito supera el 30% del valor del plan, desbloqueás materiales extra.</div>
+            <div style="font-weight:900;color:var(--gold-soft)">Total: US$ <span id="total">497</span></div>
+          </div>
+          <div style="display:flex;gap:.6rem;margin-top:10px;flex-wrap:wrap">
+            <button class="btn" id="payStripe">Pagar con Stripe</button>
+            <a class="btn outline" id="payHotmart" href="#" target="_blank" rel="noopener">Pagar con Hotmart</a>
+            <small class="sub">Tus datos de pago se guardarán de forma segura.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BONOS (texto comercial) -->
+    <section>
+      <div class="container">
+        <h2>Sobre los bonos de lanzamiento</h2>
+        <p class="sub">Podés agregarlos en el checkout con precio promocional por única vez. Ideal para acelerar la implementación sin aumentar demasiado la inversión inicial.</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS / AUTORIDAD -->
+    <section>
+      <div class="container">
+        <h2>Resultados y confianza</h2>
+        <div class="grid testi">
+          <blockquote>“Apliqué el embudo y lancé en 14 días. Primera semana, 27 ventas.”<footer>— Estudiante beta</footer></blockquote>
+          <blockquote>“El VSL y las automatizaciones me ahorraron meses. Hoy vendo todos los días.”<footer>— Emprendedor digital</footer></blockquote>
+          <blockquote>“Lo mejor es que entendés el negocio y podés delegar sin perder control.”<footer>— Profesional independiente</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTÍA + CTA FINAL -->
+    <section>
+      <div class="container card" style="border-color:rgba(255,122,26,.35)">
+        <h2>Garantía 7 días</h2>
+        <p class="sub">Probá Persaltum sin riesgo. Si no es para vos, te devolvemos el 100%.</p>
+        <a class="btn" href="#checkout">Quiero empezar ahora</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="container grid" style="gap:12px">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>¿Necesito experiencia previa?</summary><p>Podés empezar desde cero. El sistema te guía paso a paso.</p></details>
+        <details><summary>¿Cuándo accedo al contenido?</summary><p>Acceso inmediato después del pago. El Módulo 1 está disponible en la versión Pro.</p></details>
+        <details><summary>¿Cómo funciona la garantía?</summary><p>Tenés 7 días para probar. Si no te convence, pedís el reintegro completo.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+      <div>© <span id="y"></span> Persaltum. Todos los derechos reservados.</div>
+      <div><a href="#">Términos</a> · <a href="#">Privacidad</a> · <a href="mailto:soporte@persaltum.com">soporte@persaltum.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Modal de UPSELL post‑pago -->
+  <div class="modal" id="upsell">
+    <div class="box">
+      <h3 style="margin-top:0;color:var(--gold-soft)">¡Oferta única! Aumentá resultados en 7 días</h3>
+      <p class="sub">Sumá uno de estos paquetes post‑compra con 1 clic:</p>
+      <div class="grid" style="grid-template-columns:1fr 1fr">
+        <div class="card">
+          <strong>Mini‑Curso: Herramientas IA Esenciales</strong>
+          <p class="sub">Setup de prompts, flujo de contenidos y automatizaciones iniciales.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span><span class="was">US$49</span> <strong>US$29</strong></span>
+            <a class="btn" data-upsell-add="29">Añadir y finalizar</a>
+          </div>
+        </div>
+        <div class="card">
+          <strong>Bundle: Anuncios que convierten</strong>
+          <p class="sub">Plantillas de segmentación + 20 creatividades editables.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span><span class="was">US$99</span> <strong>US$59</strong></span>
+            <a class="btn" data-upsell-add="59">Añadir y finalizar</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:.6rem;margin-top:10px">
+        <a class="btn outline" id="finishWithout">Finalizar sin esta oferta</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stripe -->
+  <script src="https://js.stripe.com/v3/"></script>
+  <script>
+    // Año y scroll
+    document.getElementById('y').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id=a.getAttribute('href');if(id.length>1){e.preventDefault();document.querySelector(id).scrollIntoView({behavior:'smooth'})}}));
+
+    // Countdown (48h por usuario con localStorage)
+    const el = document.getElementById('deadline');
+    const now = Date.now();
+    const EXISTING = localStorage.getItem('ps_deadline');
+    const deadline = EXISTING ? Number(EXISTING) : (now + 48*60*60*1000);
+    localStorage.setItem('ps_deadline', deadline);
+    (function tick(){
+      const t = Math.max(0, deadline - Date.now());
+      const h = String(Math.floor(t/3.6e6)).padStart(2,'0');
+      const m = String(Math.floor((t%3.6e6)/6e4)).padStart(2,'0');
+      const s = String(Math.floor((t%6e4)/1e3)).padStart(2,'0');
+      if(el) el.textContent = `${h}:${m}:${s}`;
+      if(t>0) requestAnimationFrame(tick);
+    })();
+
+    // Carrito
+    const planRadios = document.querySelectorAll('input[name="plan"]');
+    const addonChecks = document.querySelectorAll('.addon');
+    const totalEl = document.getElementById('total');
+    const summaryEl = document.getElementById('summary');
+    let planSel = 'starter';
+
+    function getPlanPrice(){const r=[...planRadios].find(x=>x.checked); return r ? Number(r.dataset.price) : 49;}
+    function getPlanName(){const r=[...planRadios].find(x=>x.checked); const v=r? r.value : 'starter'; return v==='pro'?'Pro':(v==='premium'?'Mentoría 1:1':'Starter');}
+    function getAddons(){return [...addonChecks].filter(x=>x.checked).map(x=>({name:x.dataset.name, price:Number(x.dataset.price)}));}
+    function refresh(){
+      const base = getPlanPrice();
+      const addons = getAddons();
+      const addSum = addons.reduce((a,b)=>a+b.price,0);
+      const total = base + addSum;
+      totalEl.textContent = total.toFixed(0);
+      const names = addons.length? addons.map(a=>a.name+` (US$${a.price})`).join(', ') : '—';
+      summaryEl.textContent = `Plan: ${getPlanName()} · Add‑ons: ${names}`;
+    }
+    planRadios.forEach(r=>r.addEventListener('change',refresh));
+    addonChecks.forEach(c=>c.addEventListener('change',refresh));
+    document.querySelectorAll('[data-select-plan]').forEach(btn=>btn.addEventListener('click',()=>{
+      const v=btn.dataset.selectPlan; document.querySelector(`input[name=plan][value=${v}]`).checked=true; refresh();
+    }));
+    refresh();
+
+    // Stripe checkout
+    const stripe = Stripe(window.STRIPE_PUBLISHABLE_KEY || 'pk_test_PLACEHOLDER');
+    async function createCheckoutSession(payload){
+      const res = await fetch('/api/create-checkout-session', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify(payload)
+      });
+      if(!res.ok){throw new Error('Error iniciando checkout');}
+      return await res.json();
+    }
+    function currentPayload(){
+      const planRadio=[...planRadios].find(x=>x.checked);
+      const plan = planRadio ? planRadio.value : 'starter';
+      const addons = getAddons();
+      return { plan, addons };
+    }
+    document.getElementById('payStripe').addEventListener('click', async ()=>{
+      try{
+        const session = await createCheckoutSession(currentPayload());
+        await stripe.redirectToCheckout({ sessionId: session.id });
+      }catch(e){ alert(e.message || 'Hubo un problema con el pago.'); }
+    });
+
+    // Hotmart: reemplace HOTMART_URL segun el producto/oferta
+    document.getElementById('payHotmart').addEventListener('click', (e)=>{
+      const planRadio=[...planRadios].find(x=>x.checked);
+      const plan = planRadio ? planRadio.value : 'starter';
+      const HOTMART_MAP = {
+        starter: 'https://pay.hotmart.com/PRODUCT_STARTER',
+        pro: 'https://pay.hotmart.com/PRODUCT_PRO',
+        premium: 'https://pay.hotmart.com/PRODUCT_PREMIUM'
+      };
+      e.currentTarget.href = HOTMART_MAP[plan] || HOTMART_MAP.starter;
+    });
+
+    // Upsell modal (simulado tras pago)
+    const modal = document.getElementById('upsell');
+    document.getElementById('finishWithout').addEventListener('click',()=>{
+      modal.style.display='none'; window.location.href = '/gracias.html';
+    });
+    document.querySelectorAll('[data-upsell-add]').forEach(btn=>btn.addEventListener('click',()=>{
+      modal.style.display='none'; window.location.href = '/gracias.html?upsell=1';
+    }));
+  </script>
+</body>
+</html>

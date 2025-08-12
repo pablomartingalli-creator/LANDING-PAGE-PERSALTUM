@@ -1,0 +1,4 @@
+Template name: persaltum_last_call
+Language: es_AR
+Body: Cierre hoy 23:59 ⏰ Últimas plazas a precio de lanzamiento.
+Sumate ahora: {{1}}

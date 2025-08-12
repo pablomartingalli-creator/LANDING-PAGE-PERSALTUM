@@ -1,0 +1,4 @@
+Template name: persaltum_cart_reminder
+Language: es_AR
+Body: ¡Hola {{1}}! Vimos que dejaste el checkout a mitad de camino.
+¿Querés que te ayude a finalizar? Podés continuar acá: {{2}}

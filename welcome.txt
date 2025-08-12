@@ -1,0 +1,5 @@
+Template name: persaltum_welcome
+Language: es_AR
+Body: ¡Hola {{1}}! Soy del equipo Persaltum 👋
+Tu acceso ya está listo: {{2}}
+Si necesitás ayuda, respondé a este mensaje. 💬

@@ -1,0 +1,19 @@
+Subject: Bienvenido/a a Persaltum – Acceso y primeros pasos
+
+Hola {{first_name}},
+
+¡Bienvenido/a a Persaltum! Ya podés acceder a tu cuenta desde este enlace:
+{{login_url}}
+
+Qué incluye tu plan {{plan}}:
+- Acceso inmediato al contenido correspondiente
+- Comunidad + soporte según plan
+- Actualizaciones (plan Pro)
+
+Próximos pasos:
+1) Mirá el VSL de bienvenida y configurá tu objetivo semanal.
+2) Entrá al Módulo 1 (Clase 1) y completá la actividad.
+3) Respondé este email con tu foco de la semana.
+
+Abrazo,
+Equipo Persaltum
